@@ -1,11 +1,11 @@
-event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
-401910054,2026-11-29T20:30Z,STATUS_IN_PROGRESS,CLE,MIA,5,14,,,,,,,Rocket Arena,3417,1,0,,,,,,CLE,MIA,,
-401910051,2026-11-29T21:00Z,STATUS_IN_PROGRESS,MEM,LAL,29,13,,,,,,,FedExForum,1392,1,0,,,,,,MEM,LAL,,
-401910052,2026-11-29T21:00Z,STATUS_IN_PROGRESS,SA,BOS,24,2,,,,,,,Frost Bank Center,780,1,0,,,,,,SA,BOS,,
-401910053,2026-11-29T22:00Z,STATUS_SCHEDULED,UTAH,PHX,26,21,Draft Kings,PHX -4.5,4.5,221.5,+160,-191,Delta Center,3093,1,0,,,,,,UTAH,PHX,108.5,113.0
-401910055,2026-11-29T23:00Z,STATUS_SCHEDULED,DET,ORL,8,19,Draft Kings,DET -4.5,-4.5,206.5,-179,+150,Little Caesars Arena,5404,1,0,,,,,,DET,ORL,105.5,101.0
-401910056,2026-11-29T23:00Z,STATUS_SCHEDULED,NY,ATL,18,1,Draft Kings,NY -5.5,-5.5,218.5,-217,+180,Madison Square Garden,1830,1,0,,,,,,NY,ATL,112.0,106.5
-401910057,2026-11-29T23:00Z,STATUS_SCHEDULED,TOR,DEN,28,7,Draft Kings,DEN -2.5,2.5,224.5,+121,-143,Scotiabank Arena,1838,1,0,,,,,,TOR,DEN,111.0,113.5
-401910058,2026-11-29T23:00Z,STATUS_SCHEDULED,POR,NO,22,3,Draft Kings,POR -11.5,-11.5,227.5,-480,+369,Moda Center,3423,1,0,,,,,,POR,NO,119.5,108.0
-401910059,2026-11-30T01:30Z,STATUS_SCHEDULED,GS,LAC,9,12,Draft Kings,GS -3.5,-3.5,215.5,-155,+130,Chase Center,6270,1,0,,,,,,GS,LAC,109.5,106.0
-401910060,2026-11-30T02:00Z,STATUS_SCHEDULED,SAC,MIN,23,16,Draft Kings,MIN -9.5,9.5,219.5,+301,-380,Golden 1 Center,5310,1,0,,,,,,SAC,MIN,105.0,114.5
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse
+401910054,2026-11-29T20:30Z,STATUS_FINAL,CLE,MIA,5,14,,,,,,,Rocket Arena,3417,1,0,,,,,,CLE,MIA
+401910051,2026-11-29T21:00Z,STATUS_FINAL,MEM,LAL,29,13,,,,,,,FedExForum,1392,1,0,,,,,,MEM,LAL
+401910052,2026-11-29T21:00Z,STATUS_FINAL,SA,BOS,24,2,,,,,,,Frost Bank Center,780,1,0,,,,,,SA,BOS
+401910053,2026-11-29T22:00Z,STATUS_FINAL,UTAH,PHX,26,21,,,,,,,Delta Center,3093,1,0,,,,,,UTAH,PHX
+401910055,2026-11-29T23:00Z,STATUS_FINAL,DET,ORL,8,19,,,,,,,Little Caesars Arena,5404,1,0,,,,,,DET,ORL
+401910056,2026-11-29T23:00Z,STATUS_FINAL,NY,ATL,18,1,,,,,,,Madison Square Garden,1830,1,0,,,,,,NY,ATL
+401910057,2026-11-29T23:00Z,STATUS_FINAL,TOR,DEN,28,7,,,,,,,Scotiabank Arena,1838,1,0,,,,,,TOR,DEN
+401910058,2026-11-29T23:00Z,STATUS_FINAL,POR,NO,22,3,,,,,,,Moda Center,3423,1,0,,,,,,POR,NO
+401910059,2026-11-30T01:30Z,STATUS_IN_PROGRESS,GS,LAC,9,12,,,,,,,Chase Center,6270,1,0,,,,,,GS,LAC
+401910060,2026-11-30T02:00Z,STATUS_IN_PROGRESS,SAC,MIN,23,16,,,,,,,Golden 1 Center,5310,1,0,,,,,,SAC,MIN
