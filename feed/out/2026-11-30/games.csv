@@ -1,0 +1,8 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse
+401910061,2026-12-01T00:00Z,STATUS_FINAL,CHA,WSH,30,27,,,,,,,Spectrum Center,1893,1,0,,,,,,CHA,WAS
+401910062,2026-12-01T00:00Z,STATUS_FINAL,DET,DEN,8,7,,,,,,,Little Caesars Arena,5404,1,0,,,,,,DET,DEN
+401910063,2026-12-01T00:30Z,STATUS_FINAL,BKN,OKC,17,25,,,,,,,Barclays Center,3559,1,0,,,,,,BKN,OKC
+401910064,2026-12-01T00:30Z,STATUS_FINAL,HOU,LAL,10,13,,,,,,,Toyota Center (Houston),1394,1,0,,,,,,HOU,LAL
+401910065,2026-12-01T01:00Z,STATUS_FINAL,DAL,BOS,6,2,,,,,,,American Airlines Center,516,1,0,,,,,,DAL,BOS
+401910066,2026-12-01T01:00Z,STATUS_FINAL,MIL,SA,15,24,,,,,,,Fiserv Forum,5777,1,0,,,,,,MIL,SA
+401910067,2026-12-01T03:00Z,STATUS_HALFTIME,SAC,NO,23,3,,,,,,,Golden 1 Center,5310,1,0,,,,,,SAC,NO
