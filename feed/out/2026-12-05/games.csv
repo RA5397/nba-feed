@@ -1,0 +1,3 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401909452,2026-12-06T00:30Z,STATUS_SCHEDULED,DET,BOS,8,2,DraftKings,BOS -5.5,5.5,206.5,+181,-218,Little Caesars Arena,5404,1,0,,,,,,DET,BOS,100.5,106.0
+401909453,2026-12-06T03:00Z,STATUS_SCHEDULED,POR,MEM,22,29,DraftKings,POR -4.5,-4.5,223.5,-181,+152,Moda Center,3423,1,0,,,,,,POR,MEM,114.0,109.5
