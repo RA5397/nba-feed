@@ -1,8 +1,8 @@
-event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
-401937096,2026-12-06T20:30Z,STATUS_IN_PROGRESS,HOU,PHX,10,21,,,,,,,Toyota Center (Houston),1394,1,0,,,,,,HOU,PHX,,
-401937097,2026-12-06T22:00Z,STATUS_SCHEDULED,UTAH,MIL,26,15,DraftKings,UTAH -2.5,-2.5,231.5,-148,+125,Delta Center,3093,1,0,,,,,,UTAH,MIL,117.0,114.5
-401937098,2026-12-06T23:00Z,STATUS_SCHEDULED,CLE,ORL,5,19,DraftKings,CLE -1.5,-1.5,221.5,-109,-109,Rocket Arena,3417,1,0,,,,,,CLE,ORL,111.5,110.0
-401937099,2026-12-06T23:00Z,STATUS_SCHEDULED,NY,WSH,18,27,DraftKings,NY -9.5,-9.5,216.5,-449,+348,Madison Square Garden,1830,1,0,,,,,,NY,WAS,113.0,103.5
-401937100,2026-12-07T00:00Z,STATUS_SCHEDULED,MIN,LAC,16,12,DraftKings,MIN -7.5,-7.5,217.5,-308,+249,Target Center,2029,1,0,,,,,,MIN,LAC,112.5,105.0
-401937101,2026-12-07T00:00Z,STATUS_SCHEDULED,OKC,LAL,25,13,DraftKings,OKC -1.5,-1.5,224.5,-121,+103,Paycom Center,2559,1,0,,,,,,OKC,LAL,113.0,111.5
-401937102,2026-12-07T02:00Z,STATUS_SCHEDULED,DEN,SAC,7,23,DraftKings,DEN -14.5,-14.5,230.5,-930,+620,Ball Arena,892,1,0,,,,,,DEN,SAC,122.5,108.0
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse
+401937096,2026-12-06T20:30Z,STATUS_FINAL,HOU,PHX,10,21,,,,,,,Toyota Center (Houston),1394,1,0,,,,,,HOU,PHX
+401937097,2026-12-06T22:00Z,STATUS_FINAL,UTAH,MIL,26,15,,,,,,,Delta Center,3093,1,0,,,,,,UTAH,MIL
+401937098,2026-12-06T23:00Z,STATUS_FINAL,CLE,ORL,5,19,,,,,,,Rocket Arena,3417,1,0,,,,,,CLE,ORL
+401937099,2026-12-06T23:00Z,STATUS_FINAL,NY,WSH,18,27,,,,,,,Madison Square Garden,1830,1,0,,,,,,NY,WAS
+401937100,2026-12-07T00:00Z,STATUS_FINAL,MIN,LAC,16,12,,,,,,,Target Center,2029,1,0,,,,,,MIN,LAC
+401937101,2026-12-07T00:00Z,STATUS_FINAL,OKC,LAL,25,13,,,,,,,Paycom Center,2559,1,0,,,,,,OKC,LAL
+401937102,2026-12-07T02:00Z,STATUS_IN_PROGRESS,DEN,SAC,7,23,,,,,,,Ball Arena,892,1,0,,,,,,DEN,SAC
