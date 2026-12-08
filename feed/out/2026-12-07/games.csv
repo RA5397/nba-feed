@@ -1,0 +1,5 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse
+401937103,2026-12-08T00:00Z,STATUS_FINAL,IND,MIA,11,14,,,,,,,Gainbridge Fieldhouse,2183,1,0,,,,,,IND,MIA
+401937104,2026-12-08T00:30Z,STATUS_FINAL,TOR,CHA,28,30,,,,,,,Scotiabank Arena,1838,1,0,,,,,,TOR,CHA
+401937105,2026-12-08T01:00Z,STATUS_IN_PROGRESS,CHI,BKN,4,17,,,,,,,United Center,1847,1,0,,,,,,CHI,BKN
+401937106,2026-12-08T01:00Z,STATUS_IN_PROGRESS,NO,GS,3,9,,,,,,,Smoothie King Center,985,1,0,,,,,,NO,GS
