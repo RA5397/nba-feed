@@ -1,0 +1,2 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401909456,2026-12-12T01:00Z,STATUS_SCHEDULED,BOS,SA,2,24,Draft Kings,SA -1.5,1.5,211.5,+110,-130,Hinkle Fieldhouse,2032,0,1,,,,,,BOS,SA,105.0,106.5
