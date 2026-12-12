@@ -1,0 +1,9 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401910090,2026-12-12T22:00Z,STATUS_SCHEDULED,MEM,MIL,29,15,Draft Kings,MEM -9.5,-9.5,226.5,-386,+306,FedExForum,1392,1,0,,,,,,MEM,MIL,118.0,108.5
+401910091,2026-12-13T00:00Z,STATUS_SCHEDULED,WSH,CHA,27,30,Draft Kings,WSH -1.5,-1.5,216.5,-109,-109,Capital One Arena,1823,1,0,,,,,,WAS,CHA,109.0,107.5
+401910092,2026-12-13T00:30Z,STATUS_SCHEDULED,PHI,ORL,20,19,Draft Kings,PHI -3.5,-3.5,215.5,-155,+130,Xfinity Mobile Arena,1845,1,0,,,,,,PHI,ORL,109.5,106.0
+401910093,2026-12-13T01:00Z,STATUS_SCHEDULED,CLE,GS,5,9,Draft Kings,CLE -3.5,-3.5,233.5,-147,+124,Rocket Arena,3417,1,0,,,,,,CLE,GS,118.5,115.0
+401910094,2026-12-13T01:30Z,STATUS_SCHEDULED,MIA,NY,14,18,Draft Kings,MIA -2.5,-2.5,224.5,-136,+115,Kaseya Center,3438,1,0,,,,,,MIA,NY,113.5,111.0
+401910095,2026-12-13T02:00Z,STATUS_SCHEDULED,PHX,MIN,21,16,Draft Kings,MIN -1.5,1.5,216.5,+110,-130,Mortgage Matchup Center,1949,1,0,,,,,,PHX,MIN,107.5,109.0
+401910096,2026-12-13T02:30Z,STATUS_SCHEDULED,UTAH,DEN,26,7,Draft Kings,DEN -5.5,5.5,235.5,+180,-217,Delta Center,3093,1,0,,,,,,UTAH,DEN,115.0,120.5
+401910097,2026-12-13T03:00Z,STATUS_SCHEDULED,POR,ATL,22,1,Draft Kings,POR -1.5,-1.5,227.5,-117,-101,Moda Center,3423,1,0,,,,,,POR,ATL,114.5,113.0
