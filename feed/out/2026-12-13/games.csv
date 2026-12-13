@@ -1,0 +1,7 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401910098,2026-12-13T20:00Z,STATUS_SCHEDULED,BKN,BOS,17,2,DraftKings,BOS -8.5,8.5,212.5,+261,-324,Barclays Center,3559,1,0,,,,,,BKN,BOS,102.0,110.5
+401910099,2026-12-13T20:30Z,STATUS_SCHEDULED,OKC,TOR,25,28,DraftKings,OKC -4.5,-4.5,223.5,-184,+154,Paycom Center,2559,1,0,,,,,,OKC,TOR,114.0,109.5
+401910100,2026-12-13T22:00Z,STATUS_SCHEDULED,IND,DET,11,8,DraftKings,IND -1.5,-1.5,218.5,-114,-104,Gainbridge Fieldhouse,2183,1,0,,,,,,IND,DET,110.0,108.5
+401910101,2026-12-13T23:00Z,STATUS_SCHEDULED,CHI,HOU,4,10,DraftKings,HOU -10.5,10.5,226.5,+348,-448,United Center,1847,1,0,,,,,,CHI,HOU,108.0,118.5
+401910102,2026-12-14T00:00Z,STATUS_SCHEDULED,SA,LAC,24,12,DraftKings,SA -6.5,-6.5,221.5,-237,+196,Frost Bank Center,780,1,0,,,,,,SA,LAC,114.0,107.5
+401910103,2026-12-14T02:00Z,STATUS_SCHEDULED,SAC,NO,23,3,DraftKings,NO -4.5,4.5,230.5,+140,-166,Golden 1 Center,5310,1,0,,,,,,SAC,NO,113.0,117.5
