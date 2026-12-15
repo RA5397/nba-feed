@@ -1,0 +1,3 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401910115,2026-12-16T01:00Z,STATUS_SCHEDULED,CLE,SA,5,24,Draft Kings,SA -4.5,4.5,225.5,+162,-194,Rocket Arena,3417,1,0,,,,,,CLE,SA,110.5,115.0
+401910116,2026-12-16T04:00Z,STATUS_SCHEDULED,POR,DEN,22,7,Draft Kings,DEN -1.5,1.5,231.5,+102,-121,Moda Center,3423,1,0,,,,,,POR,DEN,115.0,116.5
