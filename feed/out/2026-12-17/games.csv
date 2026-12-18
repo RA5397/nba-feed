@@ -1,4 +1,4 @@
 event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
-401910130,2026-12-18T00:00Z,STATUS_SCHEDULED,IND,POR,11,22,Draft Kings,POR -2.5,2.5,227.5,+119,-141,Gainbridge Fieldhouse,2183,1,0,,,,,,IND,POR,112.5,115.0
-401910131,2026-12-18T00:00Z,STATUS_SCHEDULED,PHI,DAL,20,6,Draft Kings,PHI -9.5,-9.5,224.5,-353,+282,Xfinity Mobile Arena,1845,1,0,,,,,,PHI,DAL,117.0,107.5
-401910132,2026-12-18T02:00Z,STATUS_SCHEDULED,DEN,ATL,7,1,Draft Kings,DEN -4.5,-4.5,234.5,-178,+149,Ball Arena,892,1,0,,,,,,DEN,ATL,119.5,115.0
+401910130,2026-12-18T00:00Z,STATUS_IN_PROGRESS,IND,POR,11,22,,,,,,,Gainbridge Fieldhouse,2183,1,0,,,,,,IND,POR,,
+401910131,2026-12-18T00:00Z,STATUS_IN_PROGRESS,PHI,DAL,20,6,,,,,,,Xfinity Mobile Arena,1845,1,0,,,,,,PHI,DAL,,
+401910132,2026-12-18T02:00Z,STATUS_SCHEDULED,DEN,ATL,7,1,DraftKings,DEN -4.5,-4.5,234.5,-178,+149,Ball Arena,892,1,0,,,,,,DEN,ATL,119.5,115.0
