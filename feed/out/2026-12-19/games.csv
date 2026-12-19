@@ -1,0 +1,5 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401910145,2026-12-19T23:00Z,STATUS_SCHEDULED,CHA,POR,30,22,DraftKings,POR -4.5,4.5,211.5,+155,-185,Spectrum Center,1893,1,0,,,,,,CHA,POR,103.5,108.0
+401910146,2026-12-20T00:00Z,STATUS_SCHEDULED,ATL,ORL,1,19,DraftKings,ATL -4.5,-4.5,216.5,-184,+154,State Farm Arena,1827,1,0,,,,,,ATL,ORL,110.5,106.0
+401910147,2026-12-20T01:00Z,STATUS_SCHEDULED,DAL,CHI,6,4,DraftKings,DAL -6.5,-6.5,227.5,-229,+190,American Airlines Center,516,1,0,,,,,,DAL,CHI,117.0,110.5
+401910148,2026-12-20T02:00Z,STATUS_SCHEDULED,DEN,LAL,7,13,DraftKings,DEN -5.5,-5.5,233.5,-215,+179,Ball Arena,892,1,0,,,,,,DEN,LAL,119.5,114.0
