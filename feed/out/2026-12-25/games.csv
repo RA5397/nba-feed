@@ -1,0 +1,6 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401909097,2026-12-25T17:00Z,STATUS_IN_PROGRESS,NY,SA,18,24,,,,,,,Madison Square Garden,1830,1,0,,,,,,NY,SA,,
+401909098,2026-12-25T19:30Z,STATUS_SCHEDULED,BOS,MIA,2,14,DraftKings,BOS -6.5,-6.5,226.5,-230,+191,TD Garden,1824,1,0,,,,,,BOS,MIA,116.5,110.0
+401909099,2026-12-25T22:00Z,STATUS_SCHEDULED,LAL,PHI,13,20,DraftKings,LAL -1.5,-1.5,219.5,-117,-101,crypto.com Arena,1841,1,0,,,,,,LAL,PHI,110.5,109.0
+401909100,2026-12-26T01:00Z,STATUS_SCHEDULED,MIN,OKC,16,25,DraftKings,MIN -4.5,-4.5,223.5,-185,+155,Target Center,2029,1,0,,,,,,MIN,OKC,114.0,109.5
+401909101,2026-12-26T03:30Z,STATUS_SCHEDULED,GS,DEN,9,7,DraftKings,DEN -4.5,4.5,235.5,+155,-185,Chase Center,6270,1,0,,,,,,GS,DEN,115.5,120.0
