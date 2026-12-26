@@ -1,0 +1,9 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401910187,2026-12-26T18:00Z,STATUS_IN_PROGRESS,WSH,POR,27,22,,,,,,,Capital One Arena,1823,1,0,,,,,,WAS,POR,,
+401910188,2026-12-26T20:30Z,STATUS_SCHEDULED,ATL,CHA,1,30,DraftKings,ATL -5.5,-5.5,211.5,-205,+171,State Farm Arena,1827,1,0,,,,,,ATL,CHA,108.5,103.0
+401910189,2026-12-26T22:00Z,STATUS_SCHEDULED,UTAH,IND,26,11,DraftKings,IND -2.5,2.5,232.5,+125,-148,Delta Center,3093,1,0,,,,,,UTAH,IND,115.0,117.5
+401910190,2026-12-26T23:00Z,STATUS_SCHEDULED,BKN,NO,17,3,DraftKings,BKN -2.5,-2.5,225.5,-135,+114,Barclays Center,3559,1,0,,,,,,BKN,NO,114.0,111.5
+401910191,2026-12-27T00:00Z,STATUS_SCHEDULED,ORL,TOR,19,28,DraftKings,ORL -3.5,-3.5,216.5,-161,+136,Kia Center,3432,1,0,,,,,,ORL,TOR,110.0,106.5
+401910192,2026-12-27T01:00Z,STATUS_SCHEDULED,CHI,DET,4,8,DraftKings,DET -4.5,4.5,225.5,+155,-185,United Center,1847,1,0,,,,,,CHI,DET,110.5,115.0
+401910193,2026-12-27T01:00Z,STATUS_SCHEDULED,DAL,PHX,6,21,DraftKings,DAL -2.5,-2.5,220.5,-140,+119,American Airlines Center,516,1,0,,,,,,DAL,PHX,111.5,109.0
+401910194,2026-12-27T03:30Z,STATUS_SCHEDULED,LAC,MEM,12,29,DraftKings,MEM -9.5,9.5,221.5,+295,-372,Intuit Dome,10642,1,0,,,,,,LAC,MEM,106.0,115.5
