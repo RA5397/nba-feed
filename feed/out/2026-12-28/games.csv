@@ -1,0 +1,5 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401910207,2026-12-29T00:30Z,STATUS_SCHEDULED,TOR,NO,28,3,DraftKings,TOR -4.5,-4.5,223.5,-179,+150,Scotiabank Arena,1838,1,0,,,,,,TOR,NO,114.0,109.5
+401910208,2026-12-29T01:00Z,STATUS_SCHEDULED,BOS,CLE,2,5,DraftKings,BOS -9.5,-9.5,221.5,-405,+319,TD Garden,1824,1,0,,,,,,BOS,CLE,115.5,106.0
+401910209,2026-12-29T02:00Z,STATUS_SCHEDULED,PHX,GS,21,9,DraftKings,PHX -9.5,-9.5,219.5,-372,+296,Mortgage Matchup Center,1949,1,0,,,,,,PHX,GS,114.5,105.0
+401910210,2026-12-29T03:30Z,STATUS_SCHEDULED,DEN,MIN,7,16,DraftKings,DEN -6.5,-6.5,230.5,-239,+198,Ball Arena,892,1,0,,,,,,DEN,MIN,118.5,112.0
