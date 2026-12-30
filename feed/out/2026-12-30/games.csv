@@ -1,0 +1,7 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401910220,2026-12-31T00:00Z,STATUS_SCHEDULED,DET,NO,8,3,Draft Kings,DET -9.5,-9.5,217.5,-397,+313,Little Caesars Arena,5404,1,0,,,,,,DET,NO,113.5,104.0
+401910221,2026-12-31T00:30Z,STATUS_SCHEDULED,TOR,WSH,28,27,Draft Kings,TOR -8.5,-8.5,217.5,-311,+252,Scotiabank Arena,1838,1,0,,,,,,TOR,WAS,113.0,104.5
+401910222,2026-12-31T01:00Z,STATUS_SCHEDULED,CHI,BOS,4,2,Draft Kings,BOS -12.5,12.5,225.5,+445,-600,United Center,1847,1,0,,,,,,CHI,BOS,106.5,119.0
+401910223,2026-12-31T02:00Z,STATUS_SCHEDULED,PHX,PHI,21,20,Draft Kings,PHX -4.5,-4.5,221.5,-172,+145,Mortgage Matchup Center,1949,1,0,,,,,,PHX,PHI,113.0,108.5
+401910224,2026-12-31T02:00Z,STATUS_SCHEDULED,UTAH,NY,26,18,Draft Kings,NY -5.5,5.5,225.5,+169,-203,Delta Center,3093,1,0,,,,,,UTAH,NY,110.0,115.5
+401910225,2026-12-31T03:00Z,STATUS_SCHEDULED,GS,HOU,9,10,Draft Kings,HOU -8.5,8.5,222.5,+250,-308,Chase Center,6270,1,0,,,,,,GS,HOU,107.0,115.5
