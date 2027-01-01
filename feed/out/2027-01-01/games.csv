@@ -1,0 +1,7 @@
+event_id,tip_utc,status,home,away,home_team_id,away_team_id,provider,details,spread_home,total,ml_home,ml_away,venue,venue_id,dome,neutral_site,wx_temp_f,wx_condition,wx_condition_id,wx_wind_mph,wx_precip_pct,home_nflverse,away_nflverse,implied_home,implied_away
+401910235,2027-01-01T22:00Z,STATUS_SCHEDULED,WSH,SA,27,24,Draft Kings,SA -11.5,11.5,216.5,+410,-544,Capital One Arena,1823,1,0,,,,,,WAS,SA,102.5,114.0
+401910236,2027-01-02T00:30Z,STATUS_SCHEDULED,DET,ORL,8,19,Draft Kings,DET -6.5,-6.5,213.5,-259,+212,Little Caesars Arena,5404,1,0,,,,,,DET,ORL,110.0,103.5
+401910237,2027-01-02T00:30Z,STATUS_SCHEDULED,TOR,LAC,28,12,Draft Kings,TOR -9.5,-9.5,217.5,-382,+302,Scotiabank Arena,1838,1,0,,,,,,TOR,LAC,113.5,104.0
+401910238,2027-01-02T01:00Z,STATUS_SCHEDULED,MIL,PHI,15,20,Draft Kings,PHI -12.5,12.5,229.5,+411,-545,Fiserv Forum,5777,1,0,,,,,,MIL,PHI,108.5,121.0
+401910239,2027-01-02T01:30Z,STATUS_SCHEDULED,HOU,DAL,10,6,Draft Kings,HOU -13.5,-13.5,219.5,-710,+510,Toyota Center (Houston),1394,1,0,,,,,,HOU,DAL,116.5,103.0
+401910240,2027-01-02T02:30Z,STATUS_SCHEDULED,UTAH,BOS,26,2,Draft Kings,BOS -8.5,8.5,224.5,+242,-298,Delta Center,3093,1,0,,,,,,UTAH,BOS,108.0,116.5
